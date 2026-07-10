@@ -114,18 +114,9 @@ Information Science Student • Web Development • Cloud Computing • Cybersec
 ### 📊 GitHub Statistics
 
 
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs?username=harshipilot&show_icons=true&locale=en&layout=compact"
-    alt="Top Languages"
-  />
-</p>
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=harshipilot&show_icons=true&locale=en"
-    alt="GitHub Stats"
-  />
+  <img src="https://streak-stats.demolab.com?user=harshipilot&theme=tokyonight" />
 </p>
 
 <p align="center">
