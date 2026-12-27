@@ -49,6 +49,7 @@ I like to understand a system end to end, build it cleanly, then test where it f
 
 <h2 align="center">Tech Stack</h2>
 
+<div align="center">
 <table>
 <tr>
 <td align="center" width="50%">
@@ -95,11 +96,13 @@ I like to understand a system end to end, build it cleanly, then test where it f
 </td>
 </tr>
 </table>
+</div>
 
 <br />
 
 <h2 align="center">GitHub Dashboard</h2>
 
+<div align="center">
 <table>
 <tr>
 <td width="50%"><img width="100%" src="https://github-stats-extended.vercel.app/api?username=harshipilot&show_icons=true&hide_border=true&bg_color=0B1026&title_color=22D3EE&icon_color=8B5CF6&text_color=C9D1D9&ring_color=3B82F6" alt="GitHub stats" /></td>
@@ -110,6 +113,7 @@ I like to understand a system end to end, build it cleanly, then test where it f
 <td width="50%"><img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=harshipilot&theme=tokyonight&utcOffset=5.5" alt="Most productive hours" /></td>
 </tr>
 </table>
+</div>
 
 <p align="center">
   <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=harshipilot&theme=tokyonight" alt="GitHub profile summary" />
